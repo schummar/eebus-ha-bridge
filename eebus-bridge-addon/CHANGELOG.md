@@ -9,6 +9,9 @@ only what changed in the packaging. Bridge changes are in the
 - New option `experimental_mgcp_provider` (default off) exports
   `EEBUS_EXP_MGCP_PROVIDER` so the experimental MGCP grid provider can be
   enabled from the add-on configuration.
+- New option `ohpcf_enabled` (default `true`): set to `false` when another
+  energy manager (e.g. evcc) should control the heat pump's compressor
+  flexibility (OHPCF).
 
 ## 0.18.0
 
