@@ -35,6 +35,7 @@ options:
   model: eebus-bridge
   serial: ""
   experimental_mgcp_provider: false
+  ohpcf_enabled: true
 schema:
   grpc_port: port
   eebus_port: port
@@ -46,3 +47,7 @@ schema:
   # Optional: exposes the experimental MGCP grid-connection-point provider
   # (README, "Kooperatives Netzsignal"). Off unless explicitly enabled.
   experimental_mgcp_provider: bool?
+  # Disable when another energy manager (e.g. evcc) should control the heat
+  # pump's compressor flexibility (OHPCF): the gateway grants that use case to
+  # the first client that claims it.
+  ohpcf_enabled: bool
