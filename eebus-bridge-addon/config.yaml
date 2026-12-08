@@ -37,6 +37,7 @@ options:
   experimental_mgcp_provider: false
   ohpcf_enabled: true
   ship_log: false
+  ship_trace: false
 schema:
   grpc_port: port
   eebus_port: port
@@ -53,3 +54,4 @@ schema:
   # the first client that claims it.
   ohpcf_enabled: bool
   ship_log: bool
+  ship_trace: bool

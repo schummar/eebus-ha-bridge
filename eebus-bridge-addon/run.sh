@@ -16,6 +16,7 @@ export EEBUS_BRAND="$(bashio::config 'brand')"
 export EEBUS_MODEL="$(bashio::config 'model')"
 export EEBUS_OHPCF_ENABLED="$(bashio::config 'ohpcf_enabled')"
 export EEBUS_SHIP_LOG="$(bashio::config 'ship_log')"
+export EEBUS_SHIP_TRACE="$(bashio::config 'ship_trace')"
 export EEBUS_CERT_STORAGE="${CERT_STORAGE}"
 
 # Experimental MGCP grid provider (README, "Kooperatives Netzsignal"). The
