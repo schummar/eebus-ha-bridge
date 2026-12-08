@@ -37,3 +37,9 @@ configuration:
       Protokolliert SHIP/SPINE-Verbindungsdetails (Handshake, Vertrauen,
       Abbrueche) des EEBUS-Stacks. Aktivieren, wenn die Waermepumpe sich nicht
       verbindet.
+  ship_trace:
+    name: SPINE-Rohnachrichten-Log
+    description: >-
+      Protokolliert zusaetzlich jede SPINE-Nachricht samt Inhalt, z. B. um zu
+      sehen, welche Messwerte die Waermepumpe anbietet. Sehr ausfuehrlich, nur
+      zur Diagnose aktivieren.

@@ -14,6 +14,9 @@ only what changed in the packaging. Bridge changes are in the
   flexibility (OHPCF).
 - New option `ship_log` (default `false`): logs SHIP/SPINE connection details
   to diagnose a heat pump that does not connect.
+- New option `ship_trace` (default `false`): additionally logs every raw
+  SPINE message including payloads, e.g. to inspect which measurements the
+  heat pump announces. Very verbose; enable only for diagnosis.
 
 ## 0.18.0
 

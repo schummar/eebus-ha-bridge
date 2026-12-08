@@ -35,3 +35,9 @@ configuration:
     description: >-
       Log SHIP/SPINE connection details (handshake, trust, aborts) from the
       EEBUS stack. Enable to diagnose a heat pump that does not connect.
+  ship_trace:
+    name: Raw SPINE message log
+    description: >-
+      Additionally log every SPINE message including its payload, e.g. to see
+      which measurements the heat pump offers. Very verbose; enable only for
+      diagnosis.
